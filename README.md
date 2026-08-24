@@ -152,4 +152,4 @@ Built with Claude (Anthropic) as a coding assistant for scaffolding modules, gen
 
 ## Demo
 
-See `demo/README.md` for the recording script. [Add embedded GIF/video link here after recording.]
+See `demo/README.md` for the recording script. [https://youtu.be/m9rvQJgs484]
